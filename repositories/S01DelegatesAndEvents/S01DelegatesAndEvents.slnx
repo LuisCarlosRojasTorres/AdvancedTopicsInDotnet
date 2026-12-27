@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="P02AnonymousMethods/P02AnonymousMethods.csproj" Id="ba431a92-cf2b-4071-bd88-95562da53ca8" />
   <Project Path="P03Lambda/P03Lambda.csproj" Id="49e5cc15-40c1-4481-b73e-e596529e7ba0" />
+  <Project Path="P04bDataEvents/P04bDataEvents.csproj" Id="7d999423-eec2-4319-9f44-04b4733ef272" />
+  <Project Path="P04NoDataEvents/P04aNoDataEvents.csproj" Id="cd14411b-2fde-4e93-b11a-24a43dda0d3e" />
   <Project Path="S01DelegatesAndEvents/P01Delegates.csproj" />
 </Solution>
