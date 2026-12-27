@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="S01DelegatesAndEvents/S01Delegates.csproj" />
+  <Project Path="P02AnonymousMethods/P02AnonymousMethods.csproj" Id="ba431a92-cf2b-4071-bd88-95562da53ca8" />
+  <Project Path="S01DelegatesAndEvents/P01Delegates.csproj" />
 </Solution>
